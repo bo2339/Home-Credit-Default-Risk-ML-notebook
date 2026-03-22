@@ -1,0 +1,22 @@
+# Data files (too large for git)
+*.csv
+input/
+
+# Processed MLP datasets
+mlp_*.csv
+
+# Python virtual environment
+.venv/
+
+# macOS
+.DS_Store
+
+# Jupyter checkpoints
+.ipynb_checkpoints/
+
+# Python cache
+__pycache__/
+*.pyc
+
+report.md
+img/
